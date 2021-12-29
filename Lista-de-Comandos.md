@@ -62,8 +62,7 @@ Os comandos estão separados por categorias
 | criar | eventmanager.bolao.criar |
 | finalizar | eventmanager.bolao.criar |
 
-# Loteria
-# /Bolao
+# /Loteria
 
 | Comando | Permissão |
 | ------- | --------- |
