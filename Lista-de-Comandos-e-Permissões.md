@@ -1,71 +1,70 @@
-## Comandos disponíveis atualmente e suas permissões
-Os comandos estão separados por categorias
+Lista com todos os comandos disponíveis atualmente, como usar e suas permissões.
 
 # /EventManager
 
-| Comando | Permissão |
-| -------- | --------- |
-| help | nenhuma |
-| info | nenhuma |
-| reload | eventmanager.admin |
+| Comando | Argumentos| Descrição | Permissão |
+| --- | --- | --- | --- |
+| help | - | Mostra o menu de ajuda geral | - |
+| info | - | Mostra a versão do plugin | - |
+| reload | - | Dá reload nas configurações |eventmanager.admin |
 
 # /Evento
 
-| Comando | Permissão |
-| ------- | --------- |
-| help | nenhuma |
-| entrar | eventmanager.entrar |
-| sair | eventmanager.entrar |
-| anunciar | eventmanager.mod |
-| ban | eventmanager.mod |
-| unban | eventmanager.mod |
-| bc | eventmanager.mod |
-| criar | eventmanager.admin |
-| daritem | eventmanager.admin |
-| darefeito | eventmanager.admin |
-| tphere | eventmanager.admin |
-| trancar | eventmanager.admin |
-| setspawn | eventmanager.admin |
-| itemclear | eventmanager.admin |
-| effectclear | eventmanager.admin |
-| finalizar | eventmanager.admin |
-| cancelar | eventmanager.admin |
-| setpremio | eventmanager.admin |
-| gamemode | eventmanager.admin |
-| flags | eventmanager.admin |
-| iniciar | eventmanager.admin |
+| Comando | Argumentos| Descrição | Permissão |
+| --- | --- | --- | --- |
+| help | - | Mostra o menu de ajuda do Evento | - |
+| entrar | - | Entra no evento | eventmanager.entrar |
+| sair | - | Sai do evento | eventmanager.entrar |
+| anunciar | - | Anuncia o evento para todos no servidor | eventmanager.mod |
+| ban | nick | Bane um jogador do evento | eventmanager.mod |
+| unban | nick | Dá unban num jogador do evento | eventmanager.mod |
+| bc | mensagem | Envia uma mensagem à todos os participantes do evento | eventmanager.mod |
+| criar | nome prêmio | Cria um evento com o nome e o prêmio inserido | eventmanager.admin |
+| daritem | [segure o item] | Dá um item especifico à todos os participantes do evento | eventmanager.admin |
+| darefeito | [segure o item] | Dá um efeito de poção à todos os participantes do evento | eventmanager.admin |
+| tphere | - | Teleporta todos os participantes do evento à sua posição atual | eventmanager.admin |
+| trancar | - | Tranca ou destranca um evento, bloqueando ou permitindo a entrada de novos jogadores | eventmanager.admin |
+| setspawn | - | Seta o spawn do evento na sua posição atual | eventmanager.admin |
+| itemclear | - | Limpa todos os itens dados dos jogadores do evento | eventmanager.admin |
+| effectclear | - | Limpa todos os efeitos dados dos jogadores do evento | eventmanager.admin |
+| finalizar | nick,nick... | Finaliza o evento atual, dando a vitória à um ou mais jogadores especificados | eventmanager.admin |
+| cancelar | - | Cancela o evento atual | eventmanager.admin |
+| setpremio | premio | Seta o prêmio do evento pro valor especificado | eventmanager.admin |
+| gamemode | surv/crea/adv/spec | Altera o gamemode de todos os participantes do evento | eventmanager.admin |
+| flags | - | Abre o menu de flags do evento | eventmanager.admin |
+| iniciar | - | Inicia o evento | eventmanager.admin |
 
 # /Quiz
 
-| Comando | Permissão |
-| ------- | --------- |
-| help | nenhuma |
-| resposta | eventmanager.quiz.responder |
-| criar | eventmanager.quiz.criar |
-| setresposta | eventmanager.quiz.criar |
+| Comando | Argumentos| Descrição | Permissão |
+| --- | --- | --- | --- |
+| help | - | Mostra o menu de ajuda do Quiz | - |
+| resposta | resposta | Responde o quiz com a resposta inserida | eventmanager.quiz.responder |
+| criar | pergunta prêmio | Cria um quiz com a pergunta e o prêmio inserido | eventmanager.quiz.criar |
+| setresposta | resposta | Seta a resposta do quiz para a resposta inserida e inicia o quiz | eventmanager.quiz.criar |
 
 # /VouF
 
-| Comando | Permissão |
-| ------- | --------- |
-| help | nenhuma |
-| resposta | eventmanager.vouf.responder |
-| criar | eventmanager.vouf.criar |
-| finalizar | eventmanager.vouf.criar |
+| Comando | Argumentos| Descrição | Permissão |
+| --- | --- | --- | --- |
+| help | - | Mostra o menu de ajuda do VouF | - |
+| resposta | true/false | Responde um VouF como verdadeiro ou falso | eventmanager.vouf.responder |
+| criar | pergunta prêmio | Cria um VouF com a pergunta e o prêmio inserido | eventmanager.vouf.criar |
+| finalizar | true/false | Finaliza o VouF atual, marcando a resposta como verdadeira ou falsa | eventmanager.vouf.criar |
 
 # /Bolao
 
-| Comando | Permissão |
-| ------- | --------- |
-| help | nenhuma |
-| apostar | eventmanager.bolao.apostar |
-| criar | eventmanager.bolao.criar |
-| finalizar | eventmanager.bolao.criar |
+| Comando | Argumentos| Descrição | Permissão |
+| --- | --- | --- | --- |
+| help | - | Mostra o menu de ajuda do Bolão | - |
+| apostar | - | Aposta no bolão atual | eventmanager.bolao.apostar |
+| criar | valorMínimo | Cria um bolão com o valor mínimo inserido | eventmanager.bolao.criar |
+| finalizar | - | Finaliza o bolão | eventmanager.bolao.criar |
 
 # /Loteria
 
-| Comando | Permissão |
-| ------- | --------- |
-| help | nenhuma |
-| apostar | eventmanager.loteria.apostar |
-| criar | eventmanager.loteria.criar |
+| Comando | Argumentos| Descrição | Permissão |
+| --- | --- | --- | --- |
+| help | - | Mostra o menu de ajuda da Loteria | - |
+| apostar | número | Aposta na loteria com o número inserido | eventmanager.loteria.apostar |
+| criar | prêmio número/random | Cria uma loteria com o prêmio especificado e com o número escolhido ou com um aleatório | eventmanager.loteria.criar |
