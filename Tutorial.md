@@ -1,10 +1,20 @@
 Tutorial de como usar os comandos do plugin, para ver a lista completa de permissões, [clique aqui](https://github.com/HenriqueNapimo1/EventManager/wiki/Lista-de-Comandos-e-Permissões).
 
+# Eventmanager
+Tutorial sobre o comando /eventmanager
+
+### /eventmanager info
+Mostra informações sobre o plugin. Não requer permissões
+
+### /eventmanager reload
+Recarrega as configurações. Precisa da permissão `eventmanager.admin`  
+Esse comando recarrega o arquivo `mensagens.yml` e o arquivo `config.yml`, ele também cancela todos os eventos ativos no momento, então, tenha cuidado antes de usar!
+
 # Evento
 Tutorial sobre o comando /evento
 
 ### /evento criar [nome] [prêmio]
-Comando para criar um evento. Para criar, você precisa da permissão `eventmanager.admin`  
+Comando para criar um evento. Precisa da permissão `eventmanager.admin`  
 O nome se refere ao nome do evento, podendo ser qualquer coisa; E o prêmio precisa ser um número, ele será a quantidade de dinheiro dado ao ganhador (ou aos ganhadores) no fim do evento. Esse valor pode ser limitado nas configurações.
 
 ### /evento entrar
