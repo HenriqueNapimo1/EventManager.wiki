@@ -2,7 +2,8 @@ Lista com todos os comandos disponíveis atualmente, como usar e suas permissõe
 
 | Permissão | Descrição | Padrão |
 | --- | --- | --- |
-| eventmanager.mod | Permissões de moderação do evento | OP |
+| eventmanager.staff | Marca o jogador como um staff | OP |
+| eventmanager.mod | Permissões de moderação do evento e de criação | OP |
 | eventmanager.admin | Todas as permissões do plugin | OP |
 | eventmanager.entrar | Permissão de entrar no evento | sim |
 | eventmanager.quiz.criar | Permissão para criar quizzes | OP |
