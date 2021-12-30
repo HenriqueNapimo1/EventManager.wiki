@@ -1,12 +1,26 @@
 Lista com todos os comandos disponíveis atualmente, como usar e suas permissões.
 
+| Permissão | Descrição | Padrão |
+| --- | --- | --- |
+| eventmanager.mod | Permissões de moderação do evento | OP |
+| eventmanager.admin | Todas as permissões do plugin | OP |
+| eventmanager.entrar | Permissão de entrar no evento | sim |
+| eventmanager.quiz.criar | Permissão para criar quizzes | OP |
+| eventmanager.quiz.responder | Permissão para responder quizzes | sim |
+| eventmanager.vouf.criar | Permissão para criar VouFs | OP |
+| eventmanager.vouf.responder | Permissão para responder VouFs | sim |
+| eventmanager.bolao.criar | Permissão para criar bolões | OP |
+| eventmanager.bolao.apostar | Permissão para apostar em bolões | sim |
+| eventmanager.loteria.criar | Permissão para criar loterias | OP |
+| eventmanager.loteria.apostar | Permissão para apostar na loteria | sim |
+
 # /EventManager
 
 | Comando | Argumentos| Descrição | Permissão |
 | --- | --- | --- | --- |
 | help | - | Mostra o menu de ajuda geral | - |
 | info | - | Mostra a versão do plugin | - |
-| reload | - | Dá reload nas configurações |eventmanager.admin |
+| reload | - | Dá reload nas configurações | eventmanager.admin |
 
 # /Evento
 
