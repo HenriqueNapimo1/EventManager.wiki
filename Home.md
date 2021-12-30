@@ -1,10 +1,8 @@
-# EventManager Wiki
+# Bem-vindo(a) à wiki!
 
 ### Páginas
-- Lista de Permissões
-- Lista de Comandos
-- Eventos
-- Quizzes
-- VouFs
-- Bolões
-- Loteria
+#### [Lista de Comandos e Permissões](https://github.com/HenriqueNapimo1/EventManager/wiki/Lista-de-Comandos-e-Permissões)
+Lista com todos os comandos, com a descrição, permissão e os argumentos necessários para executar o comando.  
+
+#### [Tutorial](https://github.com/HenriqueNapimo1/EventManager/wiki/Tutorial)
+Tutorial com descrição e informações de como usar cada comando do plugin EventManager
