@@ -6,6 +6,17 @@ Tutorial sobre o comando /eventmanager
 ### /eventmanager info
 Mostra informações sobre o plugin. Não requer permissões
 
+### /eventmanager config
+Um jeito de ver e modificar as configurações do plugin. Precisa da permissão `eventmanager.admin`  
+**Subcomandos:**
+#### /eventmanager config list
+Mostra uma lista com todas as configurações
+#### /eventmanager config info [config]
+Vê a descrição dessa configuração e o valor atual
+#### /eventmanager config set [config] [valor]
+Modifica o valor da configuração desejada para o valor inserido
+
+
 ### /eventmanager reload
 Recarrega as configurações. Precisa da permissão `eventmanager.admin`  
 Esse comando recarrega o arquivo `mensagens.yml` e o arquivo `config.yml`, ele também cancela todos os eventos ativos no momento, então, tenha cuidado antes de usar!
@@ -111,6 +122,10 @@ Seta a resposta correta do quiz e inicia o quiz para todos. A resposta pode ser 
 Responde o quiz. Precisa da permissão `eventmanager.quiz.responder`  
 Só responde caso o jogador não tenha a permissão `eventmanager.staff`. Caso a resposta inserida seja igual a resposta setada na criação, o jogador irá ganhar o quiz e irá ganhar o prêmio.
 
+### /quiz finalizar
+Finaliza o quiz. Precisa da permissão `eventmanager.quiz.criar`  
+Finaliza o quiz atual sem dar o prêmio para ninguém e anunciando o a resposta correta no chat
+
 # VouF
 Tutorial sobre o /vouf
 É feita uma pergunta na qual a resposta pode ser verdadeira ou falsa, e os jogadores terão que responder o que acharem correto, todos os jogadores que acertarem a resposta correta ganharão o prêmio.
@@ -154,3 +169,7 @@ O primeiro argumento é o prêmio, que precisa ser um número válido de dinheir
 ### /loteria apostar [número]
 Aposta na loteria. Precisa da permissão `eventmanager.loteria.apostar`  
 Aposta em um número na loteria, consumindo uma tentativa do jogador. O número máximo de tentativas pode ser configurado, mas no padrão, é 5. Quando o jogador atinge esse número de tentativas, ele é bloqueado de tentar apostar novamente. Jogadores com a permissão `eventmanager.staff` não podem participar da loteria.
+
+### /loteria finalizar
+Finaliza a loteria. Precisa da permissão `eventmanager.loteria.criar`  
+Finaliza a loteria atual sem dar o prêmio para ninguém e anunciando o número premiado no chat
