@@ -6,3 +6,6 @@ Lista com todos os comandos, com a descrição, permissão e os argumentos neces
 
 #### [Tutorial](https://github.com/HenriqueNapimo1/EventManager/wiki/Tutorial)
 Tutorial com descrição e informações de como usar cada comando do plugin EventManager
+
+#### [Arquivos do plugin](https://github.com/HenriqueNapimo1/EventManager/wiki/Arquivos-do-plugin)
+Link para os arquivos mensagens.yml e config.yml do plugin
