@@ -14,6 +14,8 @@ Lista com todos os comandos disponíveis atualmente, como usar e suas permissõe
 | eventmanager.bolao.apostar | Permissão para apostar em bolões | sim |
 | eventmanager.loteria.criar | Permissão para criar loterias | OP |
 | eventmanager.loteria.apostar | Permissão para apostar na loteria | sim |
+| eventmanager.enquete.criar | Permissão para criar uma enquete | OP |
+| eventmanager.enquete.votar | Permissão para participar duma enquete | sim |
 
 # /EventManager
 
