@@ -44,7 +44,7 @@ Lista com todos os comandos disponíveis atualmente, como usar e suas permissõe
 | effectclear | - | Limpa todos os efeitos dados dos jogadores do evento | eventmanager.admin |
 | finalizar | nick,nick... | Finaliza o evento atual, dando a vitória à um ou mais jogadores especificados | eventmanager.admin |
 | cancelar | - | Cancela o evento atual | eventmanager.admin |
-| setpremio | premio | Seta o prêmio do evento pro valor especificado | eventmanager.admin |
+| setpremio | prêmio | Seta o prêmio do evento pro valor especificado | eventmanager.admin |
 | gamemode | surv/crea/adv/spec | Altera o gamemode de todos os participantes do evento | eventmanager.admin |
 | flags | - | Abre o menu de flags do evento | eventmanager.admin |
 | iniciar | - | Inicia o evento | eventmanager.admin |
@@ -83,3 +83,13 @@ Lista com todos os comandos disponíveis atualmente, como usar e suas permissõe
 | help | - | Mostra o menu de ajuda da Loteria | - |
 | apostar | número | Aposta na loteria com o número inserido | eventmanager.loteria.apostar |
 | criar | prêmio número/random | Cria uma loteria com o prêmio especificado e com o número escolhido ou com um aleatório | eventmanager.loteria.criar |
+
+# /Enquete
+
+| Comando | Argumentos| Descrição | Permissão |
+| --- | --- | --- | --- |
+| help | - | Mostra o menu de ajuda da Enquete | - |
+| criar | pergunta | Inicia a criação de uma enquete com a pergunta inserida | eventmanager.enquete.criar |
+| add | opção | Adiciona uma opção à ser votada na enquete | eventmanager.enquete.criar |
+| iniciar | - | Inicia a enquete com a pergunta e as opções inseridas | eventmanager.enquete.criar |
+| finalizar | <-s> | Finaliza a enquete mostrando os resultados no chat. Em -s, o resultado só é enviado para a staff | eventmanager.enquete.criar |
