@@ -89,6 +89,7 @@ Lista com todos os comandos disponíveis atualmente, como usar e suas permissõe
 | Comando | Argumentos| Descrição | Permissão |
 | --- | --- | --- | --- |
 | help | - | Mostra o menu de ajuda da Enquete | - |
+| votar | [a/b/c/d] | Vota em uma opção da enquete | eventmanager.enquete.votar |
 | criar | pergunta | Inicia a criação de uma enquete com a pergunta inserida | eventmanager.enquete.criar |
 | add | opção | Adiciona uma opção à ser votada na enquete | eventmanager.enquete.criar |
 | iniciar | - | Inicia a enquete com a pergunta e as opções inseridas | eventmanager.enquete.criar |
